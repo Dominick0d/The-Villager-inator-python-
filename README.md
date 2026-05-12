@@ -24,6 +24,16 @@ And the wiring is relatively easy
 ^130Ω resistor is needed
 
 Now that the things are all wired all you need to do is now coppy this code
+
+well actualy past me, you might have to intall some things first 
+first `pip install pygame`
+then dowload three adio files 
+[hmm.mp3](https://github.com/user-attachments/files/27647012/hmm.mp3)
+[hit2.mp3](https://github.com/user-attachments/files/27647030/hit2.mp3)
+[hit1.mp3](https://github.com/user-attachments/files/27647027/hit1.mp3)
+
+and now you should be able to use this code
+
 ```python
 minecraft villager sound 
 from gpiozero import DistanceSensor
@@ -43,9 +53,9 @@ while True:
    if sensor.distance * 100 <= 20:
       h = random.randint(1, 2)
       if h == 1:
-         pygame.mixer.Sound("/home/dommmy/Downloads/hit1.mp3").play()
+         pygame.mixer.Sound("/home/Downloads/hit1.mp3").play()
       if h == 2:
-         pygame.mixer.Sound("/home/dommmy/Downloads/hit2.mp3").play()
+         pygame.mixer.Sound("/home/Downloads/hit2.mp3").play()
       green.off()
       red.on()
       sleep(.25)
@@ -56,7 +66,7 @@ while True:
       if sensor.distance * 100 >= 20:
          r = random.randint(1, 100)
          if r <= 10:
-            pygame.mixer.Sound("/home/dommmy/Downloads/hmm-minecraft-villager-sound-effect-made-with-Voicemod.mp3").play()
+            pygame.mixer.Sound("/home/hmm.mp3").play()
       sleep (.25)
 
 ``` 
